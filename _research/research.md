@@ -22,11 +22,11 @@ author_profile: true
   <div class="chip-row chip-row-bottom">
     <div class="chip-card">
       <img src="/images/chip_aux_transient.jpg" alt="Aux Transient Chip">
-      <p class="chip-caption"><strong>③</strong> Fast-Slow Two-Module High-Power-Density DC-DC Converter<br><span class="chip-venue">CICC 2024 / JSSC 2025 · 180nm BCD</span></p>
+      <p class="chip-caption"><strong>③</strong> Fast-Slow Two-Module High-Power-Density DC-DC Converter<br><span class="chip-venue">CICC 2024 / JSSC 2026 · 180nm BCD</span></p>
     </div>
     <div class="chip-card">
       <img src="/images/chip_inductor_first.jpg" alt="Inductor-First Chip">
-      <p class="chip-caption"><strong>④</strong> Multi-Path Inductor-First Inductor-on-Ground Hybrid Converter<br><span class="chip-venue">CICC 2023 / JSSC 2024 · 180nm BCD</span></p>
+      <p class="chip-caption"><strong>④</strong> Multi-Path Inductor-First Inductor-on-Ground Hybrid Converter<br><span class="chip-venue">CICC 2023 / JSSC 2025 · 180nm BCD</span></p>
     </div>
     <div class="chip-card">
       <img src="/images/chip_sdsd.jpg" alt="SDSD Chip">
@@ -89,7 +89,7 @@ author_profile: true
 
 ![Fast-Slow Architecture and Transient Waveforms](/images/fig_aux_transient.jpg)
 
-*Published at CICC (2024); extended version in JSSC (2025)*
+*Published at CICC (2024); extended version in JSSC (2026)*
 
 ---
 
@@ -107,7 +107,7 @@ author_profile: true
 
 ![Inductor-First Topology and Efficiency Results](/images/fig_inductor_first.jpg)
 
-*Published at CICC (2023); extended version in JSSC (2024)*
+*Published at CICC (2023); extended version in JSSC (2025)*
 
 ---
 

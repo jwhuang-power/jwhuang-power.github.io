@@ -11,7 +11,7 @@ toc_label: "On this page"
 
 <div class="pub-banner">
   <h3>Research Direction: High Performance Power Management Solution</h3>
-  <p class="headline">Published &amp; accepted <span>26 papers</span>, including <span>7 as first-author</span></p>
+  <p class="headline">Published &amp; accepted <span>28 papers</span>, including <span>9 as first-author</span></p>
   <table class="pub-table">
     <tr>
       <th>Journal / Conference</th>
@@ -20,6 +20,10 @@ toc_label: "On this page"
     <tr>
       <td class="venue top">IEEE Journal of Solid-State Circuits (JSSC)</td>
       <td class="counts"><span class="fa">First-Author &times;2</span><br><span class="ca">Co-Author &times;4</span></td>
+    </tr>
+    <tr>
+      <td class="venue">IEEE Solid-State Circuits Letters (SSCL)</td>
+      <td class="counts"><span class="fa">First-Author &times;1</span></td>
     </tr>
     <tr>
       <td class="venue">IEEE Trans. Circuits Syst. I (TCAS-I)</td>
@@ -42,6 +46,10 @@ toc_label: "On this page"
       <td class="counts"><span class="fa">First-Author &times;3</span><br><span class="ca">Co-Author &times;5</span></td>
     </tr>
     <tr>
+      <td class="venue">IEEE Applied Power Electronics Conference (APEC)</td>
+      <td class="counts"><span class="fa">First-Author &times;1</span></td>
+    </tr>
+    <tr>
       <td class="venue">IEEE Int. Symposium on Circuits and Systems (ISCAS)</td>
       <td class="counts"><span class="ca">Co-Author &times;3</span></td>
     </tr>
@@ -56,12 +64,16 @@ toc_label: "On this page"
 
 ### Journal Articles
 
+- **A Distributed PoL Hybrid DC-DC Combo with Fast-Transient Bucklets and One-Pin Current Balancing**. <span class="pub-accepted">Accepted</span>  
+  *IEEE Solid-State Circuits Letters (SSCL)*, 2026.  
+  **J. Huang**, X. Mao, Z. Tong, Z. Yu, S. Han, R. P. Martins, Y. Lu.
+
 - **A Fast-Slow Two-Module High-Power-Density DC-DC Solution with Transient and Efficiency Improvements**.  
-  *IEEE Journal of Solid-State Circuits (JSSC)*, 2025.  
+  *IEEE Journal of Solid-State Circuits (JSSC)*, 2026.  
   **J. Huang**, Z. Tong, X. Mao, C.-S. Lam, R. P. Martins, Y. Lu.
 
 - **A Multi-Path Inductor-First Inductor-on-Ground Switched-Capacitor Hybrid DC-DC Converter**.  
-  *IEEE Journal of Solid-State Circuits (JSSC)*, 2024.  
+  *IEEE Journal of Solid-State Circuits (JSSC)*, 2025.  
   **J. Huang**, Z. Tong, C.-S. Lam, X. Mao, R. P. Martins, Y. Lu.
 
 - **A Symmetrical Double Step-Down Converter with Extended Voltage Conversion Ratio**.  
@@ -69,6 +81,10 @@ toc_label: "On this page"
   **J. Huang**, C.-S. Lam, Y. Lu, R. P. Martins.
 
 ### Conference Papers
+
+- **A Symmetric Quad-Inductor Hybrid Dickson DC-DC Converter for Direct 48 V to PoL Power Delivery**. <span class="pub-accepted">Accepted</span>  
+  *IEEE Applied Power Electronics Conference (APEC)*, 2027.  
+  **J. Huang**, N. Patle, E. Krause, S. Zhang, Y. Zhu, Y. Lu, R. C. N. Pilawa-Podgurski.
 
 - **A Scalable Distributed 12-to-1V Fast-Slow Hybrid DC-DC Combo with Fast-Transient Bucklets and One-Pin Current Balancing**. <span class="pub-accepted">Accepted</span>  
   *IEEE Custom Integrated Circuits Conference (CICC)*, Apr. 2026.  
@@ -107,11 +123,11 @@ toc_label: "On this page"
   W. Yang, Z. Tong, **J. Huang**, R. P. Martins, Y. Lu.
 
 - **A Double-Pulse Overlapping Laser Diode Driver with Minimum 100-ps Pulse for LiDAR Systems**.  
-  *IEEE Journal of Solid-State Circuits (JSSC)*, 2024.  
+  *IEEE Journal of Solid-State Circuits (JSSC)*, 2025.  
   Z. Tong, **J. Huang**, X. Mao, R. P. Martins, Y. Lu.
 
 - **A Bidirectional USB Power-Delivery Voltage-Regulating Cable**.  
-  *IEEE Journal of Solid-State Circuits (JSSC)*, 2024.  
+  *IEEE Journal of Solid-State Circuits (JSSC)*, 2025.  
   Z. Tong, **J. Huang**, X. Mao, R. P. Martins, Y. Lu.
 
 - **An Overview of Hybrid DC-DC Converters: From Seeds to Leaves**.  

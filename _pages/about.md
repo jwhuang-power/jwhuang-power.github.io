@@ -28,7 +28,7 @@ You can find my [CV](/files/CV_Junwei_Huang.pdf) here.
 </p>
 
 <p style="text-align:center; font-size:0.9em; color:#666;">
-From wearables to AI data centers, five silicon-proven designs address the joint optimization of efficiency, density, transient speed, conversion-ratio range, and scalability.
+From wearables to AI data centers, our silicon-proven designs address the joint optimization of efficiency, density, transient speed, conversion-ratio range, and scalability.
 </p>
 
 ---
@@ -49,11 +49,11 @@ From wearables to AI data centers, five silicon-proven designs address the joint
   <div class="chip-row chip-row-bottom">
     <div class="chip-card">
       <img src="/images/chip_aux_transient.jpg" alt="Aux Transient Chip">
-      <p class="chip-caption"><strong>③</strong> Fast-Slow Two-Module High-Power-Density DC-DC Converter<br><span class="chip-venue">CICC 2024 / JSSC 2025 · 180nm BCD</span></p>
+      <p class="chip-caption"><strong>③</strong> Fast-Slow Two-Module High-Power-Density DC-DC Converter<br><span class="chip-venue">CICC 2024 / JSSC 2026 · 180nm BCD</span></p>
     </div>
     <div class="chip-card">
       <img src="/images/chip_inductor_first.jpg" alt="Inductor-First Chip">
-      <p class="chip-caption"><strong>②</strong> Multi-Path Inductor-First Inductor-on-Ground Hybrid Converter<br><span class="chip-venue">CICC 2023 / JSSC 2024 · 180nm BCD</span></p>
+      <p class="chip-caption"><strong>②</strong> Multi-Path Inductor-First Inductor-on-Ground Hybrid Converter<br><span class="chip-venue">CICC 2023 / JSSC 2025 · 180nm BCD</span></p>
     </div>
     <div class="chip-card">
       <img src="/images/chip_sdsd.jpg" alt="SDSD Chip">
@@ -97,14 +97,14 @@ From wearables to AI data centers, five silicon-proven designs address the joint
 
 **University of California, Berkeley, EECS** · 2025.09–present
 
-Research focuses on the co-design of board-level power electronics and on-interposer **high-voltage integrated voltage regulators (HV-IVR, >6 V input)** for next-generation GPU/CPU power delivery, leveraging hybrid switched-capacitor/inductor converter topologies and scalable distributed converter arrays to achieve high aggregate current, high current density, and high power density.
+Developing vertical power delivery for next-generation AI data center processors, from in-package voltage regulator design to out-of-package board-level VRMs, with topology, package, and system co-design.
 
 **University of Macau, State Key Lab of Analog and Mixed-Signal VLSI** · 2018.08–2025.09
 
 - Designed and taped out multiple **hybrid SC/inductor DC-DC converters in 65 nm CMOS and 180 nm BCD** processes, covering the full IC design cycle from topology innovation, circuit/layout implementation, to silicon measurement.
 - Demonstrated state-of-the-art **efficiency (96.1% at 4-to-1.2 V)**, **current density (1.46 A/mm² at 12:1)**, and **transient response (63 mV droop @ 3.5 A load step)** across hybrid converters with conversion ratios from 4:1 to 12:1.
 - Pioneered a scalable multi-module parallel architecture with **one-pin decentralized current balancing**, reducing interconnect complexity from O(N) to O(1) — directly applicable to IVR arrays and vertical power delivery.
-- **26 publications**: 1 ISSCC highlight paper (1st author), 3 CICC 1st-author, 2 JSSC 1st-author, 1 TCAS-I 1st-author. Total: 6 ISSCC + 6 JSSC contributions.
+- **28 publications**: 1 ISSCC highlight paper (1st author), 3 CICC 1st-author, 2 JSSC 1st-author, 1 SSCL 1st-author, 1 TCAS-I 1st-author, 1 APEC 1st-author. Total: 6 ISSCC + 6 JSSC contributions.
 
 ---
 

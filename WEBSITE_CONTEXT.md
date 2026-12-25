@@ -274,17 +274,16 @@ Applies `text-align: justify` to `.page__content p` and `li`.
 
 ## 9. Research Identity / IVR Framing
 
-**Current positioning:** Hybrid SC/inductor DC-DC converters → IVR/HV-IVR for AI GPU/CPU power delivery
+**Current positioning:** Hybrid SC/inductor DC-DC converters → IVR for AI GPU/CPU power delivery
 
 **Key metrics to always cite:**
 - 96.1% peak efficiency (4-to-1.2V, inductor-first)
 - 1.46 A/mm² current density (12:1, one-pin array)
 - 63 mV droop @ 3.5 A load step (dual-loop LLSC, ISSCC 2025)
 - 1.02 A/mm² at 10:1 (inductor-first, CICC 2023)
-- Berkeley target: >3.0 A/mm², >20 MHz, HV-IVR >6V input
 
 **Berkeley research framing:**
-"Co-design of board-level power electronics and on-interposer HV-IVR (>6V input) for next-generation GPU/CPU power delivery, leveraging hybrid SC/inductor topologies and scalable distributed converter arrays."
+"Developing vertical power delivery for next-generation AI data center processors, from in-package voltage regulator design to out-of-package board-level VRMs, with topology, package, and system co-design."
 
 ---
 
